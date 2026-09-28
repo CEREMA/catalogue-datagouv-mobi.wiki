@@ -17,6 +17,7 @@ Ce tableau est en entrée du traitement suivant.
 à partir de la liste datasets (non archivés) de data.gouv.fr et du tableau des mots-clés (discriminants et contextuels), le 2ème traitement produit un tableau pour chaque sous-thème, comprenant les datasets trouvés en faisant une requête sur les mots-clés thématiques.
 
 ## Prochaines étapes : 
+- ce travail d'inscrit dans un projet avec le cahier des [charges suivant](spec)
 - chaque tableau des datasets thématiques doit être relu ; pour cela une colonne de validation est ajoutée, avec un commentaire ; éventuellement la relecture permet de compléter les mots-clés pertinents pour le sous-thème puis de rejouer la requête.
 - tous les tableaux ne sont pas pertinents : 
    - les sous-thèmes prioritaires sont ceux pour lesquels il est pertinent de , les types de
