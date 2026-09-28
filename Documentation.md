@@ -1,4 +1,5 @@
-L'objectif de ce projet est de cataloguer les données
+L'objectif de ce projet est de cataloguer les données de mobilité open data.
+L'objectif final est d'alimenter un portail sur les données pour l'analyse des mobilités, qui pourrait être hébergé sur ecologie.data.gouv.fr
 
 ### en entrée:
 - catalogue des datasets de data.gouv.fr : https://www.data.gouv.fr/datasets/catalogue-des-donnees-de-data-gouv-fr 
