@@ -21,4 +21,7 @@ Ce tableau est en entrée du traitement suivant.
 - tous les tableaux ne sont pas pertinents : 
    - les sous-thèmes prioritaires sont ceux pour lesquels il est pertinent de , les types de
    - certains sous-thèmes (et donc types de données) sont déjà traités par transport.data.gouv. Dans un futur portail des données de mobilité, il suffira de faire un lien vers les datasets qualifiés par transport data gouv. La liste des datasets identifiés par nos mots-clés permet éventuellement de tester la pertinence de nos requêtes, et peut être ponctuellement d'identifier des datasets qui ne sont pas encore traités par transport.data.gouv.fr
-   - certains sous-thèmes donnent peu de résultats et ne doivent pas faire l'objet d'une collection, pour l'instant.
+   - certains sous-thèmes donnent peu de résultats et ne doivent pas faire l'objet d'une collection, pour l'instant 
+   - il faut sans doute revoir la liste des types de données, cf. [ce tableau Grist](https://grist.numerique.gouv.fr/o/docs/tSEqeqXSZaRw/donnees-et-mobilite/p/9)
+
+- on pourra avec la même méthode identifier les réutilisations, API, organisations correspondant à rattacher à chaque sous-thème et publier le résultat sous forme de tableaux Grist
