@@ -3,7 +3,7 @@ L'objectif final est d'alimenter un portail sur les données pour l'analyse des 
 
 ### en entrée:
 - catalogue des datasets de data.gouv.fr : https://www.data.gouv.fr/datasets/catalogue-des-donnees-de-data-gouv-fr 
-- liste des types de données (ou "sous-thèmes") utiles dans le domaine des études de mobilité
+- liste des types de données (ou "sous-thèmes") utiles dans le domaine des études de mobilité : https://github.com/CEREMA/catalogue-datagouv-mobi/blob/main/ressources/types_donnees_mobi.csv 
 
 **1) sélection de mots-clés pertinents pour chaque sous-thème**
 La sélection est produite par un LLM à partir d'un prompt et relue.
